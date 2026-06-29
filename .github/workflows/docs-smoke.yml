@@ -56,7 +56,7 @@ jobs:
     steps:
       - name: "Checkout repository"
         # actions/checkout v6
-        uses: "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd"
+        uses: "actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10"
         with:
           # Full history is unnecessary here because the docs smoke script only
           # inspects the checked-out tree, not branch history or diff state.
@@ -65,7 +65,7 @@ jobs:
 
       - name: "Setup Python"
         # actions/setup-python v6
-        uses: "actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405"
+        uses: "actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1"
         with:
           # The docs smoke script uses only the standard library. A modern
           # pinned Python runtime keeps local reproduction straightforward and CI
