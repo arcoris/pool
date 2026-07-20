@@ -48,7 +48,7 @@ jobs:
     steps:
       - name: "Checkout tagged source"
         # actions/checkout v6
-        uses: "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd"
+        uses: "actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10"
         with:
           # Attest only stable tags. Manual dispatches must supply the exact tag.
           ref: "${{ github.event_name == 'workflow_dispatch' && inputs.release_tag || github.ref_name }}"
@@ -123,7 +123,7 @@ jobs:
 
       - name: "Generate provenance attestation"
         # actions/attest v4
-        uses: "actions/attest@59d89421af93a897026c735860bf21b6eb4f7b26"
+        uses: "actions/attest@f7c74d28b9d84cb8768d0b8ca14a4bac6ef463e6"
         with:
           subject-path: "${{ steps.meta.outputs.artifact_dir }}/${{ steps.meta.outputs.artifact_name }}"
 
