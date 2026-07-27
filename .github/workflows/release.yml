@@ -51,7 +51,7 @@ jobs:
     steps:
       - name: "Checkout stable tag source"
         # actions/checkout v6
-        uses: "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd"
+        uses: "actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803"
         with:
           # Stable releases are published from an existing SemVer tag, not from
           # branch pushes. For manual dispatches, the caller must provide the
@@ -90,7 +90,7 @@ jobs:
 
       - name: "Setup Go"
         # actions/setup-go v6
-        uses: "actions/setup-go@4a3601121dd01d1626a1e23e37211e3254c1c06c"
+        uses: "actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16"
         with:
           go-version-file: "go.mod"
           cache: true
@@ -122,7 +122,7 @@ jobs:
     steps:
       - name: "Checkout repository"
         # actions/checkout v6
-        uses: "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd"
+        uses: "actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803"
         with:
           # `gh release create --verify-tag` shells out to git and expects a
           # real repository checkout with full history and tags.

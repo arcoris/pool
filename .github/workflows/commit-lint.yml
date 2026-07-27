@@ -55,7 +55,7 @@ jobs:
     steps:
       - name: "Checkout repository"
         # actions/checkout v6
-        uses: "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd"
+        uses: "actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803"
         with:
           # commit range validation requires real history.
           fetch-depth: 0
@@ -63,7 +63,7 @@ jobs:
 
       - name: "Setup Node.js"
         # actions/setup-node v6
-        uses: "actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e"
+        uses: "actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38"
         with:
           # Match the release workflow's Node policy.
           #
@@ -75,7 +75,7 @@ jobs:
 
       - name: "Setup Python"
         # actions/setup-python v6
-        uses: "actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405"
+        uses: "actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1"
         with:
           # The repository commitlint orchestration script uses only the Python
           # standard library, but pinning the runtime keeps workflow behavior
